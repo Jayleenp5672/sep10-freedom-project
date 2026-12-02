@@ -10,10 +10,10 @@ In my research of finding technology about nail designing, I found many technolo
  When searching for these websites I searched on google nail designing software and hardware. It was really easy finding what I needed for the software part, but for the hardware I was searching quite a while for something good. So, I made my search a little more specific and that made it easier to find what I was looking for.
 
 ### Synthesized
-I synthesized using the example that was given to see how I can organize it. Also I had to change somethings to make it look neater instead of everthing being everywhere. Also I labeled a lot of things, so you would know where to look for that specific thing.
+I synthesized using the example that was given to see how I can organize it. Also I had to change something to make it look neater instead of everything being everywhere. Also I labeled a lot of things, so you would know where to look for that specific thing. I looked at the example shown on google classroom as a reference. 
 
 # Engineer Design Process
-I'm at the part of the engineer design process where we start part B. Part B talks about future technology. And I've already started to think about this. I thought that nail designing could have an advance in smart tool. Or future tools that would make nail designing more efficient. 
+Now I'm on the second part of the engineer design process. Part A talks about technology and hardware. And I've organized the hardware and technology. The next stage is stage three, where I start thinking about future designs for nail designing. 
 
 # Skills
 A skill that I learned was how to google better and how to be more organized.
