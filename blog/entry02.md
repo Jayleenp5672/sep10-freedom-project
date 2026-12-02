@@ -24,6 +24,18 @@ While doing my content.md I was having an issue with finding some hardware that 
 ### How to be more organized?
 Doing my content.md I learned how to be more organized because when it came to synthesizing it was a lot easier since my work was much more organized. Also having organized work made it easier finding information that is needed.
 
+
+
+
+
+
+
+
+
+
+
+
+
 [Previous](entry01.md) | [Next](entry03.md)
 
 [Home](../README.md)
