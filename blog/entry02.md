@@ -27,7 +27,7 @@ Doing my content.md I learned how to be more organized because when it came to s
 
 
 ## Do next
-My next thing to work on is part be which is thing a future designs for nail designing.
+My next thing to work on is part B, which is a future technology for nail designing.
 
 
 
