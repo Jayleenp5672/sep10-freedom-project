@@ -57,6 +57,10 @@ Topic: **Nail Designing**
     * If you have a press-on company the machine will help your company become more efficient
     * Also this machine will be able to apply the base coat and the top coat for your nails
 * Nail Sizing and Shapes
-  * 
+   * A nail sizing app that can tell you the size of people’s nails
+   * the app can tell you the size and what specific nail shape looks good on you
+   * sometimes people have different size nails, so the app can help you find the certain fake nail brand so it can fit perfectly
+   * people can apply this app to their websites where they sell their nails
+   * Also the app can memorize that persons size nail and the specific shape that looks good
   
 
