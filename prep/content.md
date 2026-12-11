@@ -46,7 +46,8 @@ Topic: **Nail Designing**
     * This pen makes it easier to do cat eyes on nails
     * It has multiple parts to the pen
     * Can travel with it
-    * Makes it easier than get multiple magnets 
+    * Makes it easier than get multiple magnets
+    * The pen is affordable 
 
 
 ## Part B: possible future technology
