@@ -42,7 +42,7 @@ Topic: **Nail Designing**
     * Makes doing you nails easier
     * You don’t have to worry about nail polish spilling
     * The bottle does not move
-    * 
+ * Website used: 
 
 
 ## Part B: possible future technology
