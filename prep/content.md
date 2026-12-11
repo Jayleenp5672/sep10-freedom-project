@@ -38,7 +38,11 @@ Topic: **Nail Designing**
     * Can last long
     * Comes in many colors and designs
     * Easy to apply on your nails
- *
+ * Website used: [Nail Polish Holder](https://www.target.com/p/tweexy-hinge-untippable-nail-polish-bottle-holder-zen-green-one-size/-/A-1004220475?sid=&TCID=PDS-24047327512&gclsrc=aw.ds&gad_source=1&gad_campaignid=24037792959&gbraid=0AAAAAD-5dfY5Qy8vFY49cuX0NbNg29Uqw&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_AyOSGHY-hR7ai5DmUQETcRF7i3C8oUNqEQthyMglZESILpM7L6sYRoCB18QAvD_BwE)
+    * Makes doing you nails easier
+    * You don’t have to worry about nail polish spilling
+    * The bottle does not move
+    * 
 
 
 ## Part B: possible future technology
