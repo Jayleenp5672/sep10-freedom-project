@@ -42,7 +42,11 @@ Topic: **Nail Designing**
     * Makes doing you nails easier
     * You don’t have to worry about nail polish spilling
     * The bottle does not move
- * Website used: 
+ * Website used: [Cat Eye Pen](https://www.target.com/p/tweexy-hinge-untippable-nail-polish-bottle-holder-zen-green-one-size/-/A-1004220475?sid=&TCID=PDS-24047327512&gclsrc=aw.ds&gad_source=1&gad_campaignid=24037792959&gbraid=0AAAAAD-5dfY5Qy8vFY49cuX0NbNg29Uqw&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_AyOSGHY-hR7ai5DmUQETcRF7i3C8oUNqEQthyMglZESILpM7L6sYRoCB18QAvD_BwE)
+    * This pen makes it easier to do cat eyes on nails
+    * It has multiple parts to the pen
+    * Can travel with it
+    * Makes it easier than get multiple magnets 
 
 
 ## Part B: possible future technology
